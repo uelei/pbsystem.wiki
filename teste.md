@@ -4,7 +4,7 @@
 
 ### Fluxo geração da página do produto(html + amp)
 
-**Objetivo:** Fluxo responsavel pela a criação das páginas estáticas do produto, páginas(html e amp)  
+**Objetivo:** Fluxo responsável pela a criação das páginas estáticas do produto (html e amp)  
 **Obrigatório:** Sim  
 **Fluxo Automatizado:** Sim  
 **Periodicidade:** Sempre que um novo produto for adicionando/atualizado  
@@ -13,15 +13,15 @@ com os resultados gerados pelo elasticsearch e será gerado uma página estátic
 
 ### Fluxo geração da página de categoria
 
-**Objetivo:** Fluxo responsavel pela a criação das páginas estáticas de categoria  
+**Objetivo:** Fluxo responável pela a criação das páginas estáticas de categoria  
 **Obrigatório:** Sim  
 **Fluxo Automatizado:** Sim  
 **Periodicidade:** Sempre que um novo produto for adicionando/atualizado  
 **Descrição:** 
-Assim como a página de produto a página de categoria será gerada "previamente" com todos os resultados do elasticsearch, será gerada uma página estática para cada categoria. A página deverá ser gerada ao se atulizar o produto (preços podem mudar).
+Assim como a página de produto, a página de categoria será gerada "previamente" com todos os resultados do elasticsearch e será gerada uma página estática para cada categoria. A página deverá ser gerada ao atulizar o produto (preços podem mudar).
 
 ### Fluxo tomada de decisão do Gênio  
-**Objetivo:** Fluxo responsavel pela tomada de decisão do Gênio  
+**Objetivo:** Fluxo responsável pela tomada de decisão do Gênio  
 **Obrigatório:** Sim  
 **Fluxo Automatizado:** Sim  
 **Periodicidade:** Sempre que um novo produto for adicionando/atualizado  
@@ -30,15 +30,15 @@ Para a geração de tomada de descisão(comprar ou não comprar) do Gênio dever
 
 
 ### Fluxo de busca de produto
-**Objetivo:** Fluxo responsavel pela a busca do produto  
-**Obrigatório:** Não o usuário pode "entrar" direto na página do produto  
-**Fluxo Automatizado:** Não o usuário efetuará a busca  
+**Objetivo:** Fluxo responsável pela a busca do produto  
+**Obrigatório:** Não. O usuário pode "entrar" direto na página do produto  
+**Fluxo Automatizado:** Não. O usuário efetuará a busca  
 **Periodicidade:** Manual  
 **Descrição:**  Neste fluxo será determinado como o sistema efetuará as buscas no site (qual sistema usar?)
 
 
 ### Fluxo de busca por link
-**Objetivo:** Fluxo responsavel pela a busca do produto por url  
+**Objetivo:** Fluxo responsável pela a busca do produto por url  
 **Obrigatório:** Não o usuário pode "entrar" direto na página do produto    
 **Fluxo Automatizado:** "Semi-Automatizado" o input é manual   
 **Periodicidade:** Manual  
@@ -49,7 +49,7 @@ Neste fluxo o usuário irá inserir um link e será feito uma consulta no AS par
 
 
 ### Fluxo para geração relatório produtos com maior aumento/redução de preço  
-**Objetivo:** A geração do relatório de produtos com o maior aumento e maior diminuição de preço  
+**Objetivo:** A geração do relatório de produtos com o maior aumento e maior redução de preço  
 **Obrigatório:** Sim  
 **Fluxo Automatizado:** Sim  
 **Periodicidade:** Sempre que um novo produto é atualizado/inserido  
@@ -57,7 +57,7 @@ Neste fluxo o usuário irá inserir um link e será feito uma consulta no AS par
 Neste fluxo será gerado o "relatório" de produtos que mais subiram ou abaixaram de preço 
 
 
-### Fluxo para geração produtos simalares  
+### Fluxo para geração produtos similares  
 **Objetivo:** Fluxo responsável pela geração de produtos simalares(mesma categoria)  
 **Obrigatório:** Não o usuário pode "entrar" direto na página do produto  
 **Fluxo Automatizado:** "Semi" o input é manual   
